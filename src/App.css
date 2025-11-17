@@ -1,0 +1,10 @@
+.{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.itimage{
+    height: 450px;
+    width: 450px;
+}
